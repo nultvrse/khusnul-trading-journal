@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Khusnul Trading Journal</string>
+    <string name="title_activity_main">Khusnul Trading Journal</string>
+    <string name="package_name">com.khusnul.tradingjournal</string>
+    <string name="custom_url_scheme">com.khusnul.tradingjournal</string>
+</resources>
